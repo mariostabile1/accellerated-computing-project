@@ -1,1 +1,1 @@
-# accellerated-computing-project
+# Accellerated Computing Final Project
