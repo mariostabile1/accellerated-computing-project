@@ -20,3 +20,8 @@
     - **Tipo**: orientato (rete citazioni brevetti US).
     - **Dimensione**: ~3.77 milioni di nodi, ~16.52 milioni di archi.
     - **Caratteristiche**: grafo diretto quasi aciclico, grado medio basso (~4.4), raggiungibilità molto legata alla sorgente. Confronta frontier-based e full-edge.
+
+- com-orkut (com-orkut.txt)
+    - **Tipo**: non orientato (social network Orkut con comunità).                                                                            
+    - **Dimensione**: ~3.07 milioni di nodi, ~117.18 milioni di archi (valori SNAP; intestazione non letta perché supera 100 MB).
+    - **Caratteristiche**: diametro piccolo (small-world), grado medio alto, frontiere centrali enormi. Stressa banda memoria, atomiche in SMEM e dynamic push–pull switching.
