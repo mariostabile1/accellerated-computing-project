@@ -27,7 +27,7 @@
 Ogni file sorgente deve poter essere letto e compreso con immediatezza anche da chi non ha scritto il codice. Tutti i commenti devono rispettare **tutte** le quattro regole seguenti:
 
 ### 2.1 Commenti corti e frequenti (niente blocchi giganti)
-- Commentare spesso i singoli passaggi con note brevi (1–2 righe al massimo).
+- Commentare spesso i singoli passaggi con note brevi (1–6 righe al massimo).
 - Evitare lunghi paragrafi introduttivi o spiegazioni pesanti da leggere.
 
 **Corretto:**
